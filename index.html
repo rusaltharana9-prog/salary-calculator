@@ -147,16 +147,18 @@ tfoot td{font-weight:600;border-bottom:0}
 
 <footer class="band disc"><div class="wrap">
   <p data-t="d1"><strong>Estimate only, not tax advice.</strong> The Budget 2027 rates are proposals and may change before they become law. Current rates apply from 1 April 2025.</p>
-  <p data-t="d2">How it works: monthly gross × 12, tax bands applied to the year, then ÷ 12. Take-home = gross − EPF 8% − tax. Assumes a single primary employment with no other income, allowances or reliefs. Nothing you type leaves your device.</p>
+  <p data-t="d2">How it works: monthly gross × 12, tax bands applied to the year, then ÷ 12. Take-home = gross − EPF 8% − tax. Assumes a single primary employment with no other income, allowances or reliefs. Nothing you type leaves your device. We collect anonymous visit counts (Vercel Web Analytics, no cookies).</p>
 </div></footer>
 
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
 <script src="calc.js"></script>
 <script>
 {
 const T={
  en:{h1:'Your take-home pay: now vs Budget 2027',lede:'Sri Lankan salary tax (APIT) calculator. Enter your monthly gross salary to compare today’s rates with the proposed 2027 bands.',in:'Monthly gross salary',hint:'Before tax and EPF. Basic salary plus fixed allowances.',noEpf:'No EPF (government / pensionable employee)',sm:'You save each month',sy:'Each year',wa:'Share on WhatsApp',bh:'Band-by-band breakdown (yearly)',
   d1:'<strong>Estimate only, not tax advice.</strong> The Budget 2027 rates are proposals and may change before they become law. Current rates apply from 1 April 2025.',
-  d2:'How it works: monthly gross × 12, tax bands applied to the year, then ÷ 12. Take-home = gross − EPF 8% − tax. Assumes a single primary employment with no other income, allowances or reliefs. Nothing you type leaves your device.',
+  d2:'How it works: monthly gross × 12, tax bands applied to the year, then ÷ 12. Take-home = gross − EPF 8% − tax. Assumes a single primary employment with no other income, allowances or reliefs. Nothing you type leaves your device. We collect anonymous visit counts (Vercel Web Analytics, no cookies).',
   now:'Now',nowSub:'From April 2025',neu:'Budget 2027',neuSub:'Proposed',take:'Take-home / month',gross:'Gross',epf:'EPF 8%',tax:'Tax (APIT)',eff:'Effective tax',
   noSave:'No tax at this salary under either scheme.',more:'more in your pocket under the proposal',less:'less under the proposal',
   emp:(e,t)=>`Paid by your employer on top, not deducted: EPF 12% <b>${e}</b> · ETF 3% <b>${t}</b>`,
@@ -165,7 +167,7 @@ const T={
   msg:(g,r)=>`My salary of ${g}/month in Sri Lanka:\n• Now: take-home ${r.a} (tax ${r.at})\n• Budget 2027 proposal: take-home ${r.b} (tax ${r.bt})\n• Difference: ${r.sm}/month, ${r.sy}/year\nEstimate only, 2027 rates are proposals.`,lang:'සිංහල'},
  si:{h1:'ඔබට අතට ලැබෙන වැටුප: දැන් සහ 2027 අයවැය',lede:'ශ්‍රී ලංකා වැටුප් බදු (APIT) ගණකය. අද පවතින අනුපාත සහ යෝජිත 2027 බදු පරාස සසඳා බැලීමට ඔබේ මාසික දළ වැටුප ඇතුළත් කරන්න.',in:'මාසික දළ වැටුප',hint:'බද්ද සහ EPF අඩු කිරීමට පෙර. මූලික වැටුප සහ ස්ථාවර දීමනා.',noEpf:'EPF නැත (රජයේ / විශ්‍රාම වැටුප් හිමි සේවකයෙක්)',sm:'මසකට ඉතිරි වන මුදල',sy:'වසරකට',wa:'WhatsApp හරහා බෙදාගන්න',bh:'බදු පරාස අනුව විස්තරය (වාර්ෂික)',
   d1:'<strong>මෙය ඇස්තමේන්තුවක් පමණි, බදු උපදෙස් නොවේ.</strong> 2027 අයවැය අනුපාත යෝජනා පමණක් වන අතර නීතිගත වීමට පෙර වෙනස් විය හැක. වත්මන් අනුපාත 2025 අප්‍රේල් 1 සිට බලපැවැත්වේ.',
-  d2:'ගණනය කරන ආකාරය: මාසික දළ වැටුප × 12, වාර්ෂික මුදලට බදු පරාස යොදා, ÷ 12. අතට ලැබෙන මුදල = දළ වැටුප − EPF 8% − බද්ද. වෙනත් ආදායම්, දීමනා හෝ සහන නොමැති එක් ප්‍රාථමික රැකියාවක් ලෙස උපකල්පනය කෙරේ. ඔබ ඇතුළත් කරන දත්ත ඔබේ උපාංගයෙන් පිටතට නොයයි.',
+  d2:'ගණනය කරන ආකාරය: මාසික දළ වැටුප × 12, වාර්ෂික මුදලට බදු පරාස යොදා, ÷ 12. අතට ලැබෙන මුදල = දළ වැටුප − EPF 8% − බද්ද. වෙනත් ආදායම්, දීමනා හෝ සහන නොමැති එක් ප්‍රාථමික රැකියාවක් ලෙස උපකල්පනය කෙරේ. ඔබ ඇතුළත් කරන දත්ත ඔබේ උපාංගයෙන් පිටතට නොයයි. අපි නිර්නාමික පිවිසුම් ගණන් පමණක් එකතු කරමු (Vercel Web Analytics, කුකීස් නැත).',
   now:'දැනට',nowSub:'2025 අප්‍රේල් සිට',neu:'2027 අයවැය',neuSub:'යෝජිත',take:'අතට ලැබෙන / මසකට',gross:'දළ වැටුප',epf:'EPF 8%',tax:'බද්ද (APIT)',eff:'සඵල බදු අනුපාතය',
   noSave:'මෙම වැටුපට කිසිදු ක්‍රමයක් යටතේ බද්දක් නැත.',more:'යෝජනාව යටතේ ඔබට වැඩිපුර ලැබේ',less:'යෝජනාව යටතේ අඩුවෙන් ලැබේ',
   emp:(e,t)=>`සේවා යෝජකයා අමතරව ගෙවයි, වැටුපෙන් අඩු නොකෙරේ: EPF 12% <b>${e}</b> · ETF 3% <b>${t}</b>`,
