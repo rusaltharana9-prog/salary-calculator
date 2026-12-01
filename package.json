@@ -1,0 +1,9 @@
+{
+  "name": "lk-salary-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sri Lankan salary take-home and APIT calculator: current rates vs Budget 2027 proposal",
+  "scripts": {
+    "test": "node --test"
+  }
+}
